@@ -1,0 +1,1 @@
+session_id,pair_id,image_path,depth_path,rgb_host_ts_us,depth_host_ts_us,rgb_device_ts_us,depth_device_ts_us,sync_diff_ms,device_diff_ms,rgb_sequence,depth_sequence,saved_utc,valid_depth_pct

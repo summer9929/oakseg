@@ -1,0 +1,71 @@
+{
+  "session_id": "20261211T102228_59c296d4",
+  "camera": "OAK-D S2 FF / RVC2",
+  "depthai_version": "3.12.2",
+  "rgb_sensor_size_wh": [
+    1352,
+    1012
+  ],
+  "rgb_frame_type": "Type.BGR888p",
+  "rgb_size_wh": [
+    1280,
+    960
+  ],
+  "aligned_depth_size_wh": [
+    1280,
+    960
+  ],
+  "stereo_size_wh": [
+    1280,
+    800
+  ],
+  "camera_fps": 25.0,
+  "sync_threshold_ms": 20.0,
+  "sync_attempts": -1,
+  "depth_unit": "mm",
+  "depth_invalid": 0,
+  "depth_dtype": "uint16",
+  "rgb_dtype": "uint8",
+  "rgb_undistorted": true,
+  "alignment_target": "CAM_A",
+  "K_rgb": [
+    [
+      969.251708984375,
+      0.0,
+      637.027099609375
+    ],
+    [
+      0.0,
+      969.251708984375,
+      473.1692199707031
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "K_depth": [
+    [
+      969.251708984375,
+      0.0,
+      637.027099609375
+    ],
+    [
+      0.0,
+      969.251708984375,
+      473.1692199707031
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "intrinsics_equal": true,
+  "stereo_preset": "FAST_ACCURACY",
+  "subpixel": true,
+  "left_right_check": true,
+  "extended_disparity": false,
+  "disparity_to_depth_use_spec_translation": false
+}

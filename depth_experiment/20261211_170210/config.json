@@ -1,0 +1,20 @@
+{
+    "depthai_version": "3.12.2",
+    "rgb_size": [
+        1280,
+        960
+    ],
+    "mono_size": [
+        1280,
+        800
+    ],
+    "fps": 15,
+    "sync_ms": 20,
+    "lr_check": true,
+    "subpixel": true,
+    "extended_disparity": false,
+    "num_lines": 5,
+    "record_frames": 100,
+    "min_outlier_threshold_m": 0.05,
+    "other_stereo_settings": "SDK defaults"
+}
